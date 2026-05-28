@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Tax Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar">
+
+    <h1>💰 Finance</h1>
+
+    <ul>
+
+      <li>
+        <a href="dashboard.html">
+          Dashboard
+        </a>
+      </li>
+
+      <li>
+        <a href="chart.html">
+          Chart
+        </a>
+      </li>
+
+      <li>
+        <a href="savings.html">
+          Savings Goal
+        </a>
+      </li>
+
+      <li>
+        <a href="tax.html">
+          Tax Calculator
+        </a>
+      </li>
+
+      <li class="logout"><a href="#" onclick="logout()">Logout</a></li>
+
+    </ul>
+
+  </aside>
+
+  <!--MAIN-->
+
+  <main class="main">
+
+    <div class="topbar">
+
+      <h1>🧾 Tax Calculator</h1>
+
+    </div>
+
+    <!-- TAX BOX  -->
+
+    <div class="tax-box">
+
+      <h2>
+        Annual Tax Estimation
+      </h2>
+
+      <!-- Annual Income -->
+
+      <div class="tax-card">
+
+        <p>
+          Annual Income
+        </p>
+
+        <h1 id="taxIncome">
+          ₹0
+        </h1>
+
+      </div>
+
+      <!-- Estimated Tax -->
+
+      <div class="tax-card red">
+
+        <p>
+          Estimated Tax
+        </p>
+
+        <h1 id="taxAmount">
+          ₹0
+        </h1>
+
+      </div>
+
+      <!-- After Tax -->
+
+      <div class="tax-card green">
+
+        <p>
+          Income After Tax
+        </p>
+
+        <h1 id="afterTax">
+          ₹0
+        </h1>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+
+<script src="scriptpft.js"></script>
+
+</body>
+</html>

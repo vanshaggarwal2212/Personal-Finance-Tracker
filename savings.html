@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Savings Goal</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR  -->
+
+  <aside class="sidebar">
+
+    <h1>💰 Finance</h1>
+
+    <ul>
+
+      <li>
+        <a href="dashboard.html">
+          Dashboard
+        </a>
+      </li>
+
+      <li>
+        <a href="chart.html">
+          Chart
+        </a>
+      </li>
+
+      <li>
+        <a href="savings.html">
+          Savings Goal
+        </a>
+      </li>
+      <li><a href="tax.html">Tax Calculator</a></li>
+
+      <li class="logout"><a href="#" onclick="logout()">Logout</a></li>
+
+    </ul>
+
+  </aside>
+
+  <!-- MAIN  -->
+
+  <main class="main">
+
+    <div class="topbar">
+
+      <h1>🎯 Savings Goal</h1>
+    </div>
+
+    <!--SAVINGS BOX -->
+<div class="goal-box">
+
+  <h2>🎯 🇹​🇪​🇱​🇱​ 🇲​🇪​ 🇾​🇴​🇺​🇷​ 🇸​🇦​🇻​🇮​🇳​🇬​ 🇬​🇴​🇦​🇱​</h2>
+
+  <div class="goal-input-box">
+
+    <input
+      type="number"
+      id="goalInput"
+      placeholder="Enter Your Goal Amount"
+    >
+
+    <button onclick="saveGoal()">
+      Save Goal
+    </button>
+
+  </div>
+
+  <div class="goal-stats">
+
+    <p id="goalText">
+      Goal: ₹0
+    </p>
+
+    <p id="savedAmount">
+      Saved: ₹0
+    </p>
+
+  </div>
+
+  <div class="progress-bar">
+
+    <div id="progress"></div>
+
+  </div>
+
+  <p class="percent-text" id="percentText">
+    0%
+  </p>
+
+</div>
+
+<script src="scriptpft.js"></script>
+
+</body>
+</html>

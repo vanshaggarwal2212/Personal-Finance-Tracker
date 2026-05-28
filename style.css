@@ -1,0 +1,756 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+}
+
+
+/*LOGIN PAGE*/
+
+.login-body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#fdfeff;
+}
+
+.login-box{
+  background:white;
+  padding:35px;
+  border-radius:12px;
+  width:800px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.8);
+  animation: popIn 0.8s ease;
+}
+
+.login-box h2{
+  margin-bottom:10px;
+}
+
+.login-box p{
+  margin-bottom:20px;
+  color:#6b7280;
+}
+
+.login-box input{
+  width:70%;
+  padding:15px;
+  margin:10px 0;
+  border-radius:8px;
+  border:2px solid #e5e7eb;
+  transition:0.5s;
+}
+
+.login-box input:focus{
+  border-color:#2563eb;
+  transform:scale(1.03);
+  outline:none;
+}
+
+.login-box button{
+  width:70%;
+  padding:15px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+  margin-top:10px;
+}
+
+.login-box button:hover{
+  background:#1d4ed8;
+  transform:scale(1.05);
+}
+
+/*DASHBOARD*/
+
+.dashboard{
+  display:flex;
+  height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+  width:240px;
+  background:#192237;
+  color:#d1d5db;
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+  height:100vh;
+}
+.logout{
+  margin-top:auto;
+}
+
+.sidebar h2{
+  color:white;
+  margin-bottom:30px;
+}
+
+.sidebar li{
+  list-style:none;
+  padding:10px;
+  margin:15px 0;
+  border-radius:10px;
+  transition:0.5s;
+}
+
+
+.sidebar li:hover{
+  background:#465f81;
+  color:white;
+}
+
+/* Main */
+
+.main{
+  flex:1;
+  background:#f9fafb;
+  padding:30px;
+  overflow-y:auto;
+  animation: fadeIn 1s ease;
+}
+
+/* Topbar */
+
+.topbar{
+  margin-bottom:30px;
+  font-family: 'Inter', sans-serif;
+}
+
+
+
+/* Cards */
+
+.summary{
+  display:flex;
+  gap:20px;
+  margin-bottom:30px;
+}
+.Expense{
+  background:#ff4c4c;
+  flex:1;
+  padding:20px;
+  border-radius:25px;
+  box-shadow:10px 4px 12px rgba(2,2,2,0.05);
+  transition:0.3s;
+  opacity:0;
+  animation: slideUp 0.8s ease forwards;
+}
+.card{
+  flex:1;
+  background:rgb(85, 130, 83);
+  padding:20px;
+  border-radius:25px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  transition:0.3s;
+  opacity:0;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.card:nth-child(1){ animation-delay:0.2s; }
+.card:nth-child(2){ animation-delay:0.4s; }
+.card:nth-child(3){ animation-delay:0.6s; }
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* Boxes */
+.transactions{
+  color: #1d4ed8;
+}
+.box{
+  background:rgb(255, 255, 255);
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  opacity:0;
+  animation: fadeUp 0.8s ease forwards;
+  animation-delay:0.5s;
+}
+
+/* Form */
+
+form input, form select{
+  padding:10px;
+  margin:5px;
+  border-radius:8px;
+  border:1px solid #e5e7eb;
+}
+
+form button{
+  padding:10px 16px;
+  background:#303e60;
+  transition:0.3s;;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+td button{
+  background:#ff4c4c;
+  border:none;
+  color:white;
+  padding:5px 10px;
+  border-radius:6px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+td button:hover{
+  background:#0d0101;
+}
+
+/* Table */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:10px;
+}
+
+th{
+  background:#f3f4f6;
+  padding:12px;
+  text-align:left;
+}
+
+td{
+  padding:12px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+/*ANIMATIONS*/
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+@keyframes slideUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes popIn{
+  from{
+    opacity:0;
+    transform:scale(0.8);
+  }
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}
+
+  
+
+/*PIE CHART*/
+
+.pie{
+  width:250px;
+  height:250px;
+  border-radius:50%;
+
+  background: conic-gradient(
+    #ff4c4c 0% 30%,    
+    rgb(85, 130, 83) 30% 100%  
+  );
+
+  position: relative;
+  margin: 30px auto;
+}
+
+/* donut hole */
+.pie::after{
+  content:"";
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  width:100px;
+  height:100px;
+  background:white;
+  border-radius:50%;
+}
+
+
+#chart{
+  width:300px !important;
+  height:300px !important;
+  margin:auto;
+  display:block;
+}
+
+
+/*
+.row{
+  width :100%;
+  display:flex;
+  justify-content:space-between;
+  width:300px;
+  padding:8px 12px;
+  background:white;
+  border-radius:8px;
+  margin:8px 0;
+  box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}*/
+
+
+
+
+.stats{
+  margin-top:20px;
+  font-size:16px;
+}
+
+.row{
+  width :100%;
+  display:flex;
+  justify-content:space-between;
+  width:1200px;
+  padding:8px 12px;
+  background:white;
+  border-radius:8px;
+  margin:8px 0;
+  box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+
+.sidebar a{
+  text-decoration:none;
+  color:inherit;
+  display:block;
+}
+
+/* for password */
+.password-box{
+  position:relative;
+  width:70%;
+  margin:auto;
+}
+
+.password-box input{
+  width:100%;
+}
+
+#togglePassword{
+  position:absolute;
+  right:15px;
+  top:50%;
+  transform:translateY(-50%);
+  cursor:pointer;
+  font-size:18px;
+}
+
+/*  ROW ANIMATIONS  */
+
+/* Add animation */
+tr{
+  animation: fadeSlide 0.4s ease;
+}
+
+@keyframes fadeSlide{
+
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* Delete animation */
+.remove{
+  animation: removeRow 0.4s ease forwards;
+}
+
+@keyframes removeRow{
+
+  to{
+    opacity:0;
+    transform:translateX(100px);
+    height:0;
+  }
+}
+
+
+/*  SUCCESS MESSAGE  */
+
+#successMsg{
+
+  color: #22c55e;
+  font-weight: 600;
+  margin-bottom: 10px;
+
+  opacity: 0;
+  transition: 0.4s ease;
+
+}
+
+
+
+/* SAVINGS GOAL  */
+
+.progress-bar{
+
+  width:100%;
+  height:30px;
+
+  background:#e5e7eb;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  margin-top:20px;
+
+}
+
+#progress{
+
+  width:0%;
+
+  height:100%;
+
+  background:#22c55e;
+
+  border-radius:20px;
+
+  transition:0.5s ease;
+
+}
+
+
+/* SAVINGS GOAL UI  */
+
+.goal-box{
+
+  max-width:700px;
+
+  margin:auto;
+
+  padding:35px;
+
+  border-radius:20px;
+
+  background:linear-gradient(
+    135deg,
+    #ffffff,
+    #f8fafc
+  );
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+  animation:fadeUp 0.8s ease;
+
+}
+
+.goal-box h2{
+
+  font-size:30px;
+
+  margin-bottom:25px;
+
+  color:#111827;
+
+}
+
+/* Input Section */
+
+.goal-input-box{
+
+  display:flex;
+
+  gap:15px;
+
+  margin-bottom:25px;
+
+}
+
+.goal-input-box input{
+
+  flex:1;
+
+  padding:14px;
+
+  border-radius:12px;
+
+  border:2px solid #e5e7eb;
+
+  font-size:16px;
+
+  transition:0.3s;
+
+}
+
+.goal-input-box input:focus{
+
+  border-color:#22c55e;
+
+  transform:scale(1.02);
+
+  outline:none;
+
+}
+
+.goal-input-box button{
+
+  padding:14px 22px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#22c55e;
+
+  color:white;
+
+  font-weight:600;
+
+  transition:0.3s;
+
+  cursor:pointer;
+
+}
+
+.goal-input-box button:hover{
+
+  background:#16a34a;
+
+  transform:translateY(-2px);
+
+}
+
+/* Goal Text */
+
+.goal-stats{
+
+  margin-bottom:20px;
+
+}
+
+.goal-stats p{
+
+  font-size:18px;
+
+  margin:10px 0;
+
+  color:#374151;
+
+}
+
+/* Progress Bar */
+
+.progress-bar{
+
+  width:100%;
+
+  height:35px;
+
+  background:#e5e7eb;
+
+  border-radius:30px;
+
+  overflow:hidden;
+
+  position:relative;
+
+}
+
+#progress{
+
+  width:0%;
+
+  height:100%;
+
+  border-radius:30px;
+
+  background:linear-gradient(
+    90deg,
+    #22c55e,
+    #16a34a
+  );
+
+  transition:0.6s ease;
+
+  position:relative;
+
+}
+
+/* Shine effect */
+
+#progress::after{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+
+  left:-40px;
+
+  width:40px;
+
+  height:100%;
+
+  background:rgba(255,255,255,0.3);
+
+  transform:skewX(-20deg);
+
+  animation:shine 2s infinite;
+
+}
+
+/* @keyframes shine{
+
+  0%{
+    left:-40px;
+  }
+
+  100%{
+    left:100%;
+  }
+
+} */
+
+/* Percentage Text */
+
+.percent-text{
+
+  margin-top:15px;
+
+  text-align:right;
+
+  font-weight:600;
+
+  color:#16a34a;
+
+  font-size:16px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .goal-input-box{
+
+    flex-direction:column;
+
+  }
+
+}
+
+
+
+
+
+
+/* TAX CALCULATOR  */
+
+.tax-box{
+
+  max-width:900px;
+
+  margin:auto;
+
+  animation:fadeUp 0.8s ease;
+
+}
+
+.tax-box h2{
+
+  margin-bottom:25px;
+
+  font-size:32px;
+
+  color:#111827;
+
+}
+
+.tax-card{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  margin-bottom:20px;
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.06);
+
+  transition:0.3s;
+
+}
+
+.tax-card:hover{
+
+  transform:translateY(-5px);
+
+}
+
+.tax-card p{
+
+  font-size:18px;
+
+  color:#6b7280;
+
+  margin-bottom:10px;
+
+}
+
+.tax-card h1{
+
+  font-size:40px;
+
+  color:#111827;
+
+}
+
+.tax-card.red{
+
+  border-left:8px solid #ef4444;
+
+}
+
+.tax-card.green{
+
+  border-left:8px solid #22c55e;
+
+}

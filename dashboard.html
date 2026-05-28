@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">  
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h1>💰Finance</h1>
+    <ul>
+      <li>Dashboard</li>
+      <!-- <li>Transactions</li> -->
+      <li><a href="chart.html">Chart</a></li>
+      <li><a href="savings.html">Savings Goal</a></li>
+      <li><a href="tax.html">Tax Calculator</a></li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <div class="topbar">
+
+  <h1>𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐔𝐬𝐞𝐫</h1>
+
+
+</div>
+
+    <!---top panel Cards -->
+    <div class="summary">
+  <div class="card">
+    <h3>Income</h3>
+    <p id="income">₹0</p>
+  </div>
+
+  <div class="Expense">
+    <h3>Expense</h3>
+    <p id="expense">₹0</p>
+  </div>
+
+  <div class="card">
+    <h3>Balance</h3>
+    <p id="balance">₹0</p>
+  </div>
+</div>
+
+
+
+    <!-- <div class="pie"></div> -->
+    <!-- Add-->
+    <div class="box">
+      <h2 class="Transactions">Add Transaction</h2>
+      <p id="successMsg"></p>
+
+      <form id="form">
+  <input type="text" id="desc" placeholder="Description" required>
+  <input type="number" id="amount" placeholder="Amount (₹)" required>
+
+  <select id="type">
+    <option value="income">Income</option>
+    <option value="expense">Expense</option>
+  </select>
+
+  <button type="submit">Add</button>
+</form>
+       </div>
+
+    <!-- Transactions-->
+    <div class="box">
+      <h2>Transactions</h2>
+
+      <table>
+  <thead>
+  <tr>
+    <th>Description</th>
+    <th>Amount</th>
+    <th>Type</th>
+    <th>Delete</th> <!-- ADD THIS -->
+  </tr>
+</thead>
+  <tbody id="list"></tbody>
+</table>
+    </div>
+
+  </main>
+
+</div>
+<audio id="cashSound" preload="auto">
+  <source src="cash.mp3" type="audio/mpeg">
+</audio>
+<script src="scriptpft.js"></script>
+</body>
+</html>

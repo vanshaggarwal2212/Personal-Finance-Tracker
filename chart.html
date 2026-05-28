@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chart</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>💰 Finance</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="chart.html">Chart</a></li>
+      <li><a href="savings.html">Savings Goal</a></li>
+      <li><a href="tax.html">Tax Calculator</a></li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <h2>Expense Chart</h2>
+
+    <!-- Chart Box -->
+    <div class="box">
+      <canvas id="chart"></canvas>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="row">
+        <span>Balance</span>
+        <span>=</span>
+        <span id="balanceText">₹0</span>
+      </div>
+
+      <div class="row">
+        <span>Expense</span>
+        <span>=</span>
+        <span id="expenseText">₹0</span>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+<!-- Your JS file -->
+<script src="scriptpft.js"></script>
+
+</body>
+</html>
